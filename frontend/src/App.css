@@ -1,0 +1,43 @@
+.app {
+  display: flex;
+  height: 100vh;
+  color: white;
+  font-family: "Inter", "Noto Sans Thai", system-ui, sans-serif;
+}
+
+.sidebar {
+  width: 180px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: black;
+}
+
+.sidebar-logo {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.sidebar-item {
+  font-size: 18px;
+  padding: 10px 10px;
+  border: none;
+  border-radius: 20px;
+  background: transparent;
+  color: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sidebar-item.active {
+  background: gray;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+}
